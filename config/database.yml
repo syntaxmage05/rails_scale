@@ -8,13 +8,14 @@ postgres: &postgres
   adapter: postgresql
   encoding: unicode
   pool: 5
-  username: postgres
-  password: password
+  username: root
 
 mysql: &mysql
   adapter: mysql2
   encoding: utf8
   username: root
+  password: Kahuhouhuru123@
+  host: localhost
 
 development:
   <<: <%= ENV['DB_MODE'] ? "*#{ENV['DB_MODE']}" : "*mysql" %>
